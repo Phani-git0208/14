@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+/* 🌈 Soft Candy Background */
+.background {
+  height: 100vh;
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4, #fbc2eb);
+  background-size: 300% 300%;
+  animation: bgMove 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🎀 Card */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  animation: popIn 0.4s ease;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* 💬 Question */
+h1 {
+  font-size: 1.4rem;
+  color: #ff4b5c;
+  margin-bottom: 15px;
+}
+
+/* 📊 Progress */
+.progress {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+/* 🎉 Buttons */
+.buttons {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+/* Different fun colors */
+.btn:nth-child(1) {
+  background: #ff6b81;
+  color: white;
+}
+
+.btn:nth-child(2) {
+  background: #70a1ff;
+  color: white;
+}
+
+.btn:nth-child(3) {
+  background: #2ed573;
+  color: white;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* 💌 Feedback Message */
+.feedback {
+  margin-top: 15px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  white-space: pre-line;
+  padding: 15px;
+  border-radius: 12px;
+  background: #fff0f5;
+  color: #ff4b5c;
+  animation: fadeIn 0.4s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 💖 Final Screen */
+.final-screen {
+  height: 100vh;
+  background: linear-gradient(120deg, #ff6b81, #ff9ff3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.final-screen h1 {
+  font-size: 2.2rem;
+}
+
+.final-screen p {
+  font-size: 1.1rem;
+}
+
+
+
+
